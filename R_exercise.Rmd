@@ -1,0 +1,284 @@
+```{r}
+name <- 'Traore Sarah Mahira' 
+print(name)
+```
+
+```{r}
+num1 <- 4; num2 <- 2; print(num1 + num2)
+```
+
+```{r}
+is_raining <- TRUE
+print(class(is_raining))
+```
+
+```{r}
+string_num <- "100" 
+integer_num <- 
+  as.integer(string_num)
+print(integer_num) 
+print(class(integer_num))
+```
+
+```{r}
+price <- 9.99 
+newPrice <- floor(price) 
+print(newPrice)
+```
+
+```{r}
+multiLine <- "Hello Sarah!\nHow are you doing? \nwelcome back!" 
+cat(multiLine, "\n")
+```
+
+```{r}
+word <- "Hello" 
+NewWord <- paste(rep(word, 5), 
+         collapse = "") 
+print(NewWord)
+```
+```{r}
+number <- 95 
+score<- as.character(number) 
+print(paste0("My score is:", score))
+```
+
+```{r}
+string <- "I have an apple and a banana" 
+word <- "apple" 
+wordPresence <- grepl(word, string) 
+print(wordPresence)
+```
+```{r}
+pi_val <- 3.14
+r <- 5 area <- pi_val * (r^2) 
+print(paste("The area of the circle is :", area))
+```
+
+```{r}
+number <- 17 
+testnumber <- number %% 2 
+cat("the result of 17 %% 2 is",
+    testnumber, "\n") 
+if (testnumber != 0) {
+  cat("Since the testnumber is not 0, the number", number, "is not even.\n") 
+  }
+```
+
+```{r}
+x <- 5 
+x <-x + 10
+print(x)
+```
+
+```{r}
+x <- 8 
+y <- 2 
+cat(x, ">", y, "\n") 
+cat(y, "<=", x, "\n")
+```
+
+```{r}
+age <- 15 
+if (age >= 13 & age <= 19) { print("You are a teenager") } else { 
+  print("You are not a teenager") }
+```
+
+```{r}
+num <- 4 
+if (num %% 2 == 0) { print("Even") } else { 
+  print("Odd") }
+```
+
+```{r}
+grade <- 95 
+if (grade < 50) { print("F") 
+  } else if (grade <= 69) { print("C") } else if (grade <= 89) { 
+  print("B") } else { 
+    print("A") }
+```
+
+```{r}
+is_logged_in <- FALSE 
+is_logged_in <- 
+  !is_logged_in
+```
+
+```{r}
+if (5 %in% c(1, 2, 3, 4, 5)) { print("5 is in the list") }
+```
+
+```{r}
+value <- NULL 
+if (is.null(value)) { 
+  print("value is None") }
+```
+
+```{r}
+fruits <- c("apple", "banana", "cherry")
+for (fruit in fruits) { 
+  print(fruit) }
+```
+
+```{r}
+sum_val <- 0 
+for (i in 1:10) { sum_val <- sum_val + i }
+print(sum_val)
+```
+
+```{r}
+i <- 1 
+while (i <= 5) {
+  print(i); i <- i + 1 }
+```
+
+```{r}
+user_input <- " " 
+while (tolower(user_input) != "stop") { user_input <- readline("Type something(or type 'stop' to end):"); cat("you typed:", user_input, "\n") } 
+cat("program ended.\n")
+```
+
+```{r}
+for (row in 1:4) { for (col in 1:4) { cat("#") }; 
+  cat("\n") }
+```
+
+```{r}
+for (i in 1:10) { if (i == 5) { break };
+  print(i) } print("Loop ended.")
+```
+
+```{r}
+for (i in 1:10) { if (i == 5) { next }; print(i) }
+```
+
+```{r}
+for (i in 1:10) { if (i == 5) { next }; print(i) }
+```
+
+```{r}
+greet <- function() { 
+  print("Hello, there!") }
+greet()
+```
+
+```{r}
+multiply <- function(a, b) { 
+  return(a * b) } result 
+<- multiply(4, 5) 
+print(paste("The product is :", result))
+```
+
+```{r}
+describe_pet <-
+  function(pet_name, animal_type = "dog") { 
+  cat("I have a", animal_type, ".\n") ; 
+  cat("My ", animal_type, "'s name is ", pet_name, ".\n", sep="") } describe_pet("buddy")
+```
+
+```{r}
+get_max <-function(numbers) { if (length(numbers) == 0) { return(NULL) } ; return(max(numbers)) } 
+nums <- c(7, 17, 15, 2, 454) 
+result <- get_max(nums) 
+print(result)
+```
+
+```{r}
+globalVariable <- "I love Data field" 
+print_global_variable <- function() { print(globalVariable) } print_global_variable()
+```
+
+```{r}
+number <- c(1, 2, 3, 4, 5, 6) 
+even_numbers <- Filter(function(x) { x %% 2 == 0 }, number)
+print(even_numbers)
+```
+
+```{r}
+celcuis <- c(0, 10, 20) 
+fahrenheit <- Map(function(c) { c * 9/5 + 32 }, celcuis) 
+print(unlist(fahrenheit))
+```
+
+```{r}
+countdown <- function(n) { 
+  if (n <= 0) { return() }; print(n); countdown(n - 1) } 
+countdown(10)
+```
+
+```{r}
+favorite_color <- c("Purple", "Brown", "Pink") 
+print(favorite_color[2])
+```
+
+```{r}
+favorite_color <- c("Purple", "Brown", "Pink") 
+favorite_color <- append(favorite_color, "black") 
+print(favorite_color)
+```
+
+```{r}
+favorite_color <- c("Purple", "Brown", "Pink") 
+favorite_color <- favorite_color[favorite_color != "Pink"] 
+print(favorite_color)
+```
+
+```{r}
+student <- list(Name = "Traoré Sarah Mahira", age = 19, course = "Data Science") print(student)
+```
+
+```{r}
+print(student[["age"]])
+```
+
+```{r}
+student[["year"]] <- 2 
+print(student)
+```
+
+```{r}
+keys <- names(student) 
+print(keys)
+```
+
+```{r}
+duplicate_list <- c(1, 2, 2, 3, 4, 4, 5) 
+normal_list <- unique(duplicate_list) 
+print(normal_list)
+```
+
+```{r}
+set1 <- c(1, 2, 3) 
+set2 <- c(2, 3, 4) 
+common <- intersect(set1, set2) 
+print(common)
+```
+```{r}
+arr <- c(1, 2, 3, 4, 5)
+print(paste("Array:", paste(arr, collapse=" "))) 
+print(paste("Type:", class(arr))) 
+print(paste("Dimension:", length(dim(arr))))
+```
+
+```{r}
+zeros_array <- matrix(0, nrow = 3, ncol = 3) 
+print(zeros_array)
+```
+
+```{r}
+data <- data.frame(Name = c("Alice", "Bob"), Age = c(24, 35)) 
+df <- data 
+print(data)
+```
+
+```{r}
+install.packages("datasets") 
+data(iris)
+print(names(iris))
+```
+
+```{r}
+df_iris <- iris 
+print(head(df_iris))
+```
+
